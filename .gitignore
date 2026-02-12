@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# AI Agents & No-Code Tools (CRITICAL)
+agents/
+.agent/
+.lovable/
+.gpt/
+.cursor/
+.bolt/
+.v0/
+.temp_ag_kit/
+lovable.config.ts
+lovable-tagger.ts
+GEMINI.md
+.gemini/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+build_output.txt
+AUDITORIA_MELHORIAS.md
